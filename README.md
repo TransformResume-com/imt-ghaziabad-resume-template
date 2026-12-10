@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/imt-ghaziabad-resume-template?ref=github)
 
-![IMT Ghaziabad Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b51-db0c-70bf-af0c-9b7cf2d6d8b3/1796829781408.webp)
+![IMT Ghaziabad Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b51-db0c-70bf-af0c-9b7cf2d6d8b3/1796829781408.webp)
 
 [Download the sample PDF](imt-ghaziabad-resume-template.pdf)
 
